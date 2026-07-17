@@ -1,11 +1,18 @@
 from telethon import TelegramClient,events
 from telegram import Bot, InputMediaPhoto
-import os
+import os 
+from dotenv import load_dotenv
 
-api_id = 34502673
-api_hash = "66880e6227aa1659565ea6f1c3039152"
+load_dotenv("C:/Users/bonas/OneDrive/Desktop/reader.py/.env")
 
-TOKEN = "8891892498:AAG-msJ015pY4DoUMnnaIjrqnb_c6lKUk80"
+print("TEST:", os.getcwd())
+print("API:", os.getenv("API_ID"))
+print(os.getenv("API_ID"))
+
+api_id = int(os.getenv("API_ID"))
+api_hash = os.getenv("API_HASH")
+
+TOKEN = os.getenv("TOKEN")
 
 SOURCE_CHANNEL = "tiagoxfinds"
 MY_CHANNEL = "@bestuniversalfinds"
